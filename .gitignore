@@ -1,0 +1,11 @@
+node_modules/
+npm-debug.log*
+.env
+*.log
+
+# Internal — not for the public repo
+grants/
+.handoff/
+
+# OS / editor cruft
+.DS_Store

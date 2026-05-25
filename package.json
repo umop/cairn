@@ -1,0 +1,32 @@
+{
+  "name": "cairn",
+  "version": "0.1.0",
+  "description": "Score files by decentralized replication; surface candidates for safe local garbage collection",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "cairn": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "selftest": "node src/cli.js --selftest"
+  },
+  "dependencies": {
+    "blockstore-core": "^5.0.2",
+    "commander": "^12.1.0",
+    "ipfs-unixfs-importer": "^15.4.0",
+    "multiformats": "^13.3.1",
+    "pretty-bytes": "^6.1.1"
+  },
+  "keywords": [
+    "ipfs",
+    "filecoin",
+    "deduplication",
+    "archival",
+    "decentralized",
+    "content-addressed"
+  ]
+}
